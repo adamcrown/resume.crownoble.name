@@ -2,3 +2,7 @@ baseURL = 'https://resume.crownoble.name/'
 languageCode = 'en-us'
 title = 'Adam Crownoble - Resume'
 theme = 'resume'
+
+# The resume lives in content/_index.html; recent Hugo versions block HTML content by default.
+[security]
+  allowContent = ['^text/html$', '^text/markdown$']
